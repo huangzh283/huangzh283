@@ -21,3 +21,4 @@ Here are some ideas to get you started:
 - Pronouns: He, his, him
 
 Please get in touch whenever you need!
+<img width="259" height="255" alt="image" src="https://github.com/user-attachments/assets/09e1ee28-bb07-4a23-8069-681a569bcfd7" />
