@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+- I'm currently working on Super Juice INC. (https://github.com/huangzh283/super_juice_inc)
+- I'm looking for people to try out my new project
+- Ask me about questions about my projects!
+- How to reach me: Gmail: huangzh2832gmail.com
+- Pronouns: He, his, him
+Please get in touch whenever you need!
